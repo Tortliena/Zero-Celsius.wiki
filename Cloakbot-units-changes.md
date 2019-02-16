@@ -1,0 +1,22 @@
+-- [[Go to home|Home]] --
+
+### Conjurer
+
+With their cloak, they consumed energy and so didn't produce this 0.1 energy as other builders. We decreased its energy consumption when moving to allow some leniency over whether they should stay cloaked or not.
+
+* Reduced moving while cloaked energy cost to 0.2 (from 0.1), so -0.1 global.
+
+### Glaive
+
+Made the glaive a little bit more spammable without fearing their losses.
+
+* Metal cost reduced to 60 (from 65).
+
+### Ronin
+
+Ronin had two main issues. The first one is similar to other skirmishers, so we prevented it to move away unpunished to easily. The second one is that, when using them, you could easily occur losses in large fights, because they would hit each others. They also prevented any allies going in front of them unless they wanted to get shot down.
+
+* Reload move speed penalty increased to 0.66 (from 0.75).
+* Speed decreased to 2.2 (from 2.3)
+* Missiles don't collide with allied units anymore. AOE friendly fire is still there though.
+* Missiles start speed is a little bit slower.
