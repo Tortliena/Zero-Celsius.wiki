@@ -4,6 +4,8 @@ Planes are fragile, so fragile that only a few AA turrets are enough to deny the
 
 ### Thunderbird
 
+The task of timing thunderbirds with ground forces has been simplified by giving more reactivity to the thunderbird with increased speed, and slightly easier EMP load discharging.
+
 * Metal cost reduced to 540 (from 550)
 * Rearm time normalized with others to 20s (from 15s)
 * HP to 1180 (from 1000)
