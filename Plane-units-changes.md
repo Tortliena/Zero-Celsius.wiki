@@ -26,4 +26,12 @@ The Likho's function overlapped quite with the raven's one as a key unit killer.
 * Auto-guided missile weapon replaced with a 3-burst bombs attack.
 * One bomb deal 1120 dmg, and has a large radius.
 
+### Raven
+
+Just increased its survivability and reduced cost to be a little bit more manageable losses.
+
+* Metal cost reduced to 270 (from 300)
+* HP to 1250 (from 1000)
+* Speed to 8.1 (from 7.9)
+
 
