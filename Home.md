@@ -1,5 +1,6 @@
 Welcome to the Zero-Celsius wiki!
 
-Changes :
+Here are the current changes made compared to the vanilla game :
 
-[[Planes]]
+* [[General gameplay changes|General changes]]
+* [[Plane units changes|Planes]]
