@@ -1,3 +1,3 @@
-[[Home|Go to home]]
+--[[Go to home|Home]] --
 
 Some infos
