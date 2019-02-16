@@ -27,3 +27,11 @@ Air units just laughed at this poor turret. With a short range and a barrage of 
 * HP to 600 (from 580)
 * Now fires 4 missiles (from 2) at 600 elmo (almost a picket range)
 * Each missile deals 500 dmg each (from 600)
+
+# Artemis
+
+We drastically reduced the metal and energy cost, so that if you forget to stop stockpiling, or if you're facing heavy air forces you don't sink all your ressources into building missiles. Also its fire rate was slightly reduced (but damage increased) to give more time to react when they empty their ammo on light targets, and gives them a more distinctive style.
+
+*Missiles cost now 10 metal/energy (from 80)
+*Reload time to 2.1s (from 1.8s)
+*Damage increased to 1650 (from 1600).
