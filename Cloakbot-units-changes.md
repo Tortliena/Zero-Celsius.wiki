@@ -8,7 +8,7 @@ With their cloak, they consumed energy and so didn't produce this 0.1 energy as 
 
 ### Glaive
 
-Made the glaive a little bit more spammable without fearing their losses.
+Already at a good place, we just reduced its cost, making it more spammable and also less punishing when ennemies are recycling their wreck.
 
 * Metal cost reduced to 60 (from 65).
 
