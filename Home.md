@@ -5,5 +5,5 @@ Here are the current changes made compared to the vanilla game :
 * [[General changes|General gameplay changes]]
 * [[Buildings|Building changes]]
 * [[Planes|Plane units changes]]
-* [[Gunship|Gunship units changes]]
+* [[Gunships|Gunship units changes]]
 * [[Cloakbots|Cloakbot units changes]]
