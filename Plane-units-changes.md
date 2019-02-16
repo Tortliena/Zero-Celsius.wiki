@@ -56,3 +56,9 @@ The swift damage was... Just plain terrible compared to other raider type units.
 * Movement boost last 5s (from 1s) and gives 1.5x more speed (from 5x) and acceleration 4x (from 6x).
 * AA missiles replaced with 2 ground-specialized missiles (40 dmg each, 3s recharge, which is about the time between each pass).
 * Laser gun dmg increased to 9 (from 7), increased cooldown to 0.21s (from 0.19s)
+
+### Crane
+
+Just increased a little bit its life.
+
+* HP to 250 (from 240)
