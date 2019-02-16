@@ -1,5 +1,10 @@
 -- [[Go to home|Home]] --
 
+# Storage
+
+Now gives a small amount of metal/energy, to give a little more purpose to have one built, even if you keep a tight ressources management. This becomes one of cheapest way to earn metal without extractors.
+
+* Now gives 0.1 metal and energy per second.
 
 # Metal extractor
 
