@@ -32,6 +32,6 @@ Air units just laughed at this poor turret. With a short range and a barrage of 
 
 We drastically reduced the metal and energy cost, so that if you forget to stop stockpiling, or if you're facing heavy air forces you don't sink all your ressources into building missiles. Also its fire rate was slightly reduced (but damage increased) to give more time to react when they empty their ammo on light targets, and gives them a more distinctive style.
 
-*Missiles cost now 10 metal/energy (from 80)
-*Reload time to 2.1s (from 1.8s)
-*Damage increased to 1650 (from 1600).
+* Missiles cost now 10 metal/energy (from 80)
+* Reload time to 2.1s (from 1.8s)
+* Damage increased to 1650 (from 1600).
