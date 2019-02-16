@@ -7,3 +7,8 @@ Here are the current changes made compared to the vanilla game :
 * [[Planes|Plane units changes]]
 * [[Gunships|Gunship units changes]]
 * [[Cloakbots|Cloakbot units changes]]
+* [[Jumpbots|Jumpbot units changes]]
+* [[Rovers|Rover units changes]]
+* [[Tanks|Tank units changes]]
+* [[Shieldbots|shieldbot units changes]]
+* [[Striders|Strider units changes]]
