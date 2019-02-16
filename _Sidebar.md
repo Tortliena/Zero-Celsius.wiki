@@ -1,3 +1,3 @@
 ## Changes
 * [[General|General gameplay changes]]
-* [[Plantes|Plane units changes]]
+* [[Planes|Plane units changes]]
