@@ -20,3 +20,7 @@ Ronin had two main issues. The first one is similar to other skirmishers, so we 
 * Speed decreased to 2.2 (from 2.3)
 * Missiles don't collide with allied units anymore. AOE friendly fire is still there though.
 * Missiles start speed is a little bit slower.
+
+### Reaver (WIP)
+
+Even as a riot unit, his low HP was a problem making his improved regeneration too situational (well, he must survive before it can have use ^^)
