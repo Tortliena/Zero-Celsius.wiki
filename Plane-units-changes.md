@@ -34,4 +34,25 @@ Just increased its survivability and reduced cost to be a little bit more manage
 * HP to 1250 (from 1000)
 * Speed to 8.1 (from 7.9)
 
+### Phoenix
 
+We added a more area denial role by making flames stay over time. Its survivability is also increased, because it is expected to be near danger zones with lots of hostiles.
+
+* Metal cost increased to 380 (from 360)
+* HP to 1400 (from 720)
+* Movement speed to 8 (from 7.9)
+* Bomb AOE reduced to 192
+* Increased number of dropped bombs to 24 (from 15)
+* Reduced bomb initial damage to 15 (from 25)
+* Added continuous area damage : 20 dps, stays 21s.
+
+### Swift
+
+The swift damage was... Just plain terrible compared to other raider type units. Its AA-only missiles were therefore traded for more ground oriented missiles (they can hit air target, but they're slow and bad at tracking). Also we made its boost last longer but gives less maximum speed to avoid too much micro-management and reaction speed.
+
+* Metal cost reduced to 120
+* HP to 330 (from 300)
+* Movement speed to 11.5 (from 13)
+* Movement boost last 5s (from 1s) and gives 1.5x more speed (from 5x) and acceleration 4x (from 6x).
+* AA missiles replaced with 2 ground-specialized missiles (40 dmg each, 3s recharge, which is about the time between each pass).
+* Laser gun dmg increased to 9 (from 7), increased cooldown to 0.21s (from 0.19s)
