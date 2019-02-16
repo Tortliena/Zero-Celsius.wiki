@@ -62,3 +62,13 @@ The swift damage was... Just plain terrible compared to other raider type units.
 Just increased a little bit its life.
 
 * HP to 250 (from 240)
+
+### Raptor
+
+Like the swift, the fact that its damage was not very good by default and that half of the firing time is swallowed by turning around the target made it a poor AA force. The raptor now has two heavy missiles, capable of taking out a swift each. Its speed was also increased to match as long as possible with fast targets (swifts and thunderbirds), and we also increased its survivability to fight also during large air and land fights.
+
+*Metal cost to 330 (from 300)
+*Does not slow down to fight enemies anymore (this isn't really needed with missiles).
+*Acceleration to 0.6 (from 0.5)
+*Max speed to 8.8 (from 7.6)
+*Laser replaced with two missiles fired in a quick-burst (330dmg each, 5s recharge, very low AOE, 550 Elmo range).
