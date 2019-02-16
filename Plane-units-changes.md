@@ -13,3 +13,17 @@ The task of timing thunderbirds with ground forces has been simplified by giving
 * AOE increased to 170 (from 160)
 * EMP damage decreased to 640 per shot (from 650)
 * EMP now deals very light damage (1.6 per shot). Don't expect to destroy anything with that though :).
+
+### Likho
+
+The Likho's function overlapped quite with the raven's one as a key unit killer. It was brought more to a frontline support role and be more easily identified as a strong and potent force. This also makes one of the planes able (although not very ideal) to breach through heavily defended zones.
+
+* Metal cost increased to 2200 (from 2000)
+* Rearm time is doubled compared to other planes.
+* HP to 3650 (from 2360).
+* Added a self-protecting shield with the following specs : 600 hp, +5hp/s, 0.2E/s regen cost.
+* Max speed to 5.7 (from 9).
+* Auto-guided missile weapon replaced with a 3-burst bombs attack.
+* One bomb deal 1120 dmg, and has a large radius.
+
+
