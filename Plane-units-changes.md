@@ -72,3 +72,7 @@ Like the swift, the fact that its damage was not very good by default and that h
 * Acceleration to 0.6 (from 0.5)
 * Max speed to 8.8 (from 7.6)
 * Laser replaced with two missiles fired in a quick-burst (330dmg each, 5s recharge, very low AOE, 550 Elmo range).
+
+### Owl
+
+The owl is usually always on the move which is fine to help it avoid enemy attention. However, its sight and jamming system are too much short ranged to allow an effective area to be protected/watched. These have therefore a slightly bigger size to be more consistent.
