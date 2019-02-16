@@ -7,3 +7,7 @@ All skirmishers were too good at kiting all units, even fast unit like raiders, 
 # Friendly fire
 
 There is reduced friendly fire (on-hit AOEs still damage friendlies, but the projectile cannot hit them anymore).
+
+# Other changes
+
+* Starting resources are now at 450, not 400. This is to keep a faster early game with metal extractors being more expensive.
