@@ -21,9 +21,12 @@ Ronin had two main issues. The first one is similar to other skirmishers, so we 
 * Missiles don't collide with allied units anymore. AOE friendly fire is still there though.
 * Missiles start speed is a little bit slower.
 
-### Reaver (WIP)
+### Reaver
 
-Even as a riot unit, his low HP was a problem making his improved regeneration too situational (well, he must survive before it can have use ^^)
+Even as a riot unit, his low HP was a problem making his improved regeneration too situational (well, it must survive to be effective ^^). With a little bit more health, it also makes a little bit more potent during front assaults.
+
+* Metal cost to 225 (from 220).
+* Health to 910 (from 820)
 
 ### Phantom
 
