@@ -24,3 +24,9 @@ Ronin had two main issues. The first one is similar to other skirmishers, so we 
 ### Reaver (WIP)
 
 Even as a riot unit, his low HP was a problem making his improved regeneration too situational (well, he must survive before it can have use ^^)
+
+### Phantom
+
+Having phantoms shoot unintentionnally its very damaging and slow recharging bullet on your own troops is a little bit sad and counter-productive, so now you don't have to worry about constantly moving them out of both side troops.
+
+* Sniper shots go through allies without hurting them.
