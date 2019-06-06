@@ -1,6 +1,6 @@
 -- [[Go to home|Home]] --
 
-Planes are fragile, so fragile that only a few AA turrets are enough to deny them access to a large area (or you need to sacrifice a lot of units). We made them more resilient so more counterforces are needed (so in exchange the enemies lose ground firepower). We will also make minor and major modifications to their weaponry (more efficient raptor, heavy bombarding Likho...).
+Planes are fragile, so fragile that only a few AA turrets are enough to deny them access to a large area (or you need to sacrifice a lot of units). We made them more resilient so more counterforces are needed (so in exchange the enemies lose ground firepower). Modifications to their weaponry were also made (more efficient raptor, heavy bombarding Likho...).
 
 ### Thunderbird
 
@@ -65,7 +65,7 @@ Just increased a little bit its life.
 
 ### Raptor
 
-Like the swift, the fact that its damage was not very good by default and that half of the firing time is swallowed by turning around the target made it a poor AA force. The raptor now has two heavy missiles, capable of taking out a swift each. Its speed was also increased to match as long as possible with fast targets (swifts and thunderbirds), and we also increased its survivability to fight also during large air and land fights.
+Like the swift, the fact that its damage was not very good by default and that half of the firing time is swallowed by turning around the target made it a poor AA force. The raptor now has two heavy missiles, capable of taking out a swift each. Its speed was also increased to match as long as possible with fast targets (swifts and thunderbirds), and this in turn also increased its survivability during large air and land fights.
 
 * Metal cost to 330 (from 300)
 * Does not slow down to fight enemies anymore (this isn't really needed with missiles).
@@ -75,4 +75,11 @@ Like the swift, the fact that its damage was not very good by default and that h
 
 ### Owl
 
-The owl is usually always on the move which is fine to help it avoid enemy attention. However, its sight and jamming system are too much short ranged to allow an effective area to be protected/watched. These have therefore a slightly bigger size to be more consistent.
+The owl is usually always on the move which is fine to help it avoid enemy attention. However, its sight, radar and jamming distance didn't allow it to cover an area consistently. These have therefore a slightly bigger size to be more effective without kid-gardening them.
+
+* Build cost reduced to 330 (from 340)
+* Health increased to 1100 (from 950)
+* Velocity reduced to 10 (from 12)
+* Radar detection distance increased to 2500 (from 2400)
+* Radar jam distance increased to 800 (from 700)
+* Sight distance increased to 800 (from 700)
