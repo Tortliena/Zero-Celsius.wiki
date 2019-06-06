@@ -25,3 +25,10 @@ The massive Krow has, along with the trident, received a shield to decrease the 
 
 * Health reduced to 14500.
 * Gains a shield with the following stat : 1800 health, +25HP/s, shareable, 260 range (between a personal shield and an aegis)
+
+### Charon
+
+The charon is supposed to be a light transport which is able to send troops near the front just behind your own defences or to make a flank. However, it often faced long range AA with radars, which prevents them to put anything near the frontline. This, along with the fact there is have a more tanky counterpart (the Hercules) whose transported units don't die with them made them in overall a poor choice..
+
+* Now has a personal jammer. Prevents radar (and longe range AA) from sniping them from afar. Note : it also hides units/structures underneath it, but good luck to provide a nice coverage :).
+* When dying, transported units does not die anymore.
