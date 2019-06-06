@@ -4,7 +4,7 @@ The amphbots have been respecialized to make them more self-sustainable. In orde
 
 ### Lobster
 
-The lobster is inconvenient to use with large armies, due to its low "gathering range" which prevents to throw a sizeable army. While adding more lobsters would have been the solution, it creates also the issue of throwing the lobsters which are supposed to solve the problem without micromanaging. With a twice as big gathering range, you should need only one or two lobster to do the same work, without having to place every units perfectly well. Also range was slightly increased to make throwing things a little more convenient and push a little bit forward its unorthodox artillery role.
+The lobster is inconvenient to use with large armies, due to its low "gathering range" which prevents throwing a sizeable army. While adding more lobsters would have been the solution, it creates also the issue of throwing the lobsters which are supposed to solve the problem without micromanaging. With a twice as big gathering range, you should need only one or two lobster to do the same work, without having to place every units perfectly well. Also range was slightly increased to make throwing things a little more convenient and push a little bit forward its unorthodox artillery role.
 
 * Health increased to 1080 (from 1040)
 * Gathering range for throwing is now 224 (from 112)
