@@ -11,5 +11,5 @@ Here are the current changes made compared to the vanilla game :
 * [[Rovers|Rover units changes]]
 * [[Tanks|Tank units changes]]
 * [[Shieldbots|shieldbot units changes]]
-* [[Amphbots|amphbot units changes
+* [[Amphbots|amphbot units changes]]
 * [[Striders|Strider units changes]]
