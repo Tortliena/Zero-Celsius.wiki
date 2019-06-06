@@ -1,6 +1,6 @@
 -- [[Go to home|Home]] --
 
-Planes are fragile, so fragile that only a few AA turrets are enough to deny them access to a large area (or you need to sacrifice a lot of units). We made them more resilient so more counterforces are needed (so in exchange the ennemies lose ground firepower). We will also make minor and major modifications to their weaponry (more efficient raptor, heavy bombarding Likho...).
+Planes are fragile, so fragile that only a few AA turrets are enough to deny them access to a large area (or you need to sacrifice a lot of units). We made them more resilient so more counterforces are needed (so in exchange the enemies lose ground firepower). We will also make minor and major modifications to their weaponry (more efficient raptor, heavy bombarding Likho...).
 
 ### Thunderbird
 
